@@ -1,16 +1,23 @@
 ## Hi there 👋
 
-<!--
-**britneyzucchini-del/britneyzucchini-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a junior full stack developer passionate about building clean, 
+functional web applications.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+React · Next.js · TypeScript · Tailwind CSS · REST APIs · React Query · Jest · Docker · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+### BookEasy — Client Booking Dashboard
+A full stack booking app where clients can book services and admins can manage appointments.
+- Built with Next.js 13+, React, TypeScript, Tailwind CSS
+- REST API with Next.js API Routes
+- Data fetching with React Query
+- Tested with Jest and Playwright
+- Deployed on Vercel
+
+🔗 [Live Demo](https://booking-dashboard-y11u.vercel.app) · [GitHub](https://github.com/britneyzucchini-del/booking-dashboard)
+
+## 📫 Contact
+- LinkedIn: www.linkedin.com/in/britney-lawson-061590414
+- Email: britneyzlawson@outlook.com
